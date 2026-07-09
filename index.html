@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Responsive Flex & Grid Layout</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="page-shell">
+      <header class="topbar">
+        <div>
+          <p class="eyebrow">Creative Studio</p>
+          <h1>Modern, responsive storytelling</h1>
+        </div>
+        <nav class="nav-links">
+          <a href="#about">About</a>
+          <a href="#stories">Stories</a>
+          <a href="#contact">Contact</a>
+        </nav>
+      </header>
+
+      <main class="main-layout">
+        <aside class="sidebar" id="about">
+          <h2>Why it works</h2>
+          <p>
+            This layout uses flexbox to align the page sections smoothly and
+            CSS grid to organize content into a polished card-based design.
+          </p>
+          <ul>
+            <li>Flexible header and hero layout</li>
+            <li>Responsive content grid</li>
+            <li>Mobile-first behavior</li>
+          </ul>
+        </aside>
+
+        <section class="content-area">
+          <section class="hero">
+            <div class="hero-copy">
+              <p class="eyebrow">Featured project</p>
+              <h2>Design that adapts beautifully on every screen.</h2>
+              <p>
+                Discover how a layout can stay clean and readable on desktop,
+                tablet, and phone screens alike.
+              </p>
+              <a class="btn" href="#stories">Explore stories</a>
+            </div>
+            <div class="hero-panel">
+              <div class="panel-card">
+                <span>01</span>
+                <h3>Flexible structure</h3>
+                <p>Balanced spacing and alignment with flexbox.</p>
+              </div>
+            </div>
+          </section>
+
+          <section class="stories" id="stories">
+            <div class="section-heading">
+              <h2>Latest updates</h2>
+              <a href="#contact">View all</a>
+            </div>
+
+            <div class="story-grid">
+              <article class="story-card">
+                <div class="card-visual visual-one"></div>
+                <h3>Urban mornings</h3>
+                <p>Photography, light, and color in motion.</p>
+              </article>
+              <article class="story-card">
+                <div class="card-visual visual-two"></div>
+                <h3>Studio notes</h3>
+                <p>Tips for setting up a calm creative workspace.</p>
+              </article>
+              <article class="story-card">
+                <div class="card-visual visual-three"></div>
+                <h3>Weekend escapes</h3>
+                <p>Simple trips that recharge the mind and body.</p>
+              </article>
+              <article class="story-card">
+                <div class="card-visual visual-four"></div>
+                <h3>Design systems</h3>
+                <p>Building consistency across different screens.</p>
+              </article>
+            </div>
+          </section>
+        </section>
+      </main>
+    </div>
+
+    <footer class="footer" id="contact">
+      <p>Built with flexbox and CSS grid for a fully responsive experience.</p>
+    </footer>
+  </body>
+</html>
